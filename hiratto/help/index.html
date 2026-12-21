@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hiratto ヘルプ</title>
+  <meta name="description" content="Hiratto の使い方、同期、無料で開ける本の数え方、購入について。">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="icon" href="/assets/hiratto.png">
+</head>
+<body>
+  <header class="site"><a href="/hiratto/">Hiratto</a></header>
+  <main>
+    <h1>Hiratto ヘルプ</h1>
+
+    <h2 id="start">はじめに</h2>
+    <ol class="steps">
+      <li><b>フォルダを選ぶ</b>中の本が、そのまま本棚に並びます</li>
+      <li><b>本を押す</b>表紙が開きます</li>
+      <li><b>めくる</b>左右にスワイプします</li>
+    </ol>
+    <p class="note">iPhone、iPad、Mac で同じ本棚にするときは、iCloud Drive の中のフォルダを選びます。</p>
+
+    <h2 id="basics">よく使う操作</h2>
+    <table class="plain">
+      <tr><td></td><th>iPhone、iPad</th><th>Mac</th></tr>
+      <tr><th>めくる</th><td>左右にスワイプ</td><td><kbd>←</kbd> <kbd>→</kbd></td></tr>
+      <tr><th>メニュー</th><td>真ん中をタップ</td><td>ウィンドウの上</td></tr>
+      <tr><th>閉じる</th><td>2本の指でつまむ</td><td>2本の指でつまむ</td></tr>
+      <tr><th>しおり</th><td>下へスワイプ</td><td><kbd>⌘</kbd> <kbd>D</kbd></td></tr>
+      <tr><th>言葉を探す</th><td>虫眼鏡</td><td><kbd>⌘</kbd> <kbd>F</kbd></td></tr>
+      <tr><th>書く</th><td>ペンのボタン</td><td>ペンのボタン</td></tr>
+    </table>
+
+    <h2 id="find">したいことから探す</h2>
+    <details>
+      <summary>本棚</summary>
+      <table class="plain">
+        <tr><th>本を追加する</th><td>「＋」→「本を取り込む」</td></tr>
+        <tr><th>棚を作る</th><td>「＋」→「棚を作成」</td></tr>
+        <tr><th>別の棚へ移す</th><td>本を長押し →「別の棚へ移す」</td></tr>
+        <tr><th>続きものをまとめる</th><td>本を長押し →「シリーズに入れる」</td></tr>
+        <tr><th>書名や背表紙を変える</th><td>本を長押し →「情報を編集」</td></tr>
+      </table>
+      <p class="note">Mac では、長押しの代わりに右クリックします。</p>
+    </details>
+    <details>
+      <summary>書き込み</summary>
+      <table class="plain">
+        <tr><th>マーカーを引く</th><td>文字を選んで、色の丸を押す</td></tr>
+        <tr><th>図形を引く</th><td>「図形」を選んで引く</td></tr>
+        <tr><th>書いたものを動かす</th><td>「投げ縄」で囲む</td></tr>
+        <tr><th>色を塗る</th><td>「バケツ」で、線に囲まれた所を押す</td></tr>
+        <tr><th>太さを細かく決める</th><td>太さのボタンを長押し</td></tr>
+        <tr><th>取り消す</th><td>曲がった矢印</td></tr>
+      </table>
+    </details>
+    <details>
+      <summary>ノート</summary>
+      <table class="plain">
+        <tr><th>ノートを作る</th><td>「＋」→「新しいノート」</td></tr>
+        <tr><th>ページを足す</th><td>最後のページで先へスワイプ。Mac では書き込みの道具のページのボタン</td></tr>
+        <tr><th>違う紙を混ぜる</th><td>ページのボタン →「ほかの紙を追加」</td></tr>
+        <tr><th>PDFや写真を入れる</th><td>ページのボタンから選ぶ</td></tr>
+        <tr><th>ページを入れ替える</th><td>ページ一覧でつかんで動かす</td></tr>
+        <tr><th>大きさ、表紙、紙を変える</th><td>ノートを開いて「ノートの設定」</td></tr>
+      </table>
+    </details>
+
+    <h2 id="sync">同期と共有</h2>
+    <table class="plain">
+      <tr><td></td><th>自分の端末</th><th>共有した相手</th></tr>
+      <tr><th>本、棚、インデックス、書き込み</th><td>同じになる</td><td>同じになる</td></tr>
+      <tr><th>しおり</th><td>同じになる</td><td>それぞれ別</td></tr>
+      <tr><th>購入</th><td>同じになる</td><td>ファミリー共有なら使える</td></tr>
+    </table>
+    <p class="note">共有フォルダには、人に渡してよい本だけを入れてください。</p>
+
+    <h2 id="files">本のファイル</h2>
+    <ul>
+      <li>開ける形式は PDF、ZIP、CBZ、RAR、CBR、7z、tar です。書き込めるのは PDF だけです。</li>
+      <li>読むだけなら、ファイルは変わりません。書き込みとページの編集は、PDF に保存します。</li>
+      <li>本棚から外しても、ファイルは残ります。</li>
+      <li>選んだフォルダに、本棚の記録の <code>.Hiratto.json</code> と、背表紙の画像の <code>.HirattoSpines</code> を作ります。</li>
+      <li>PDF のパスワードを忘れると、開けなくなります。</li>
+      <li>本や読書の記録が、開発者に届くことはありません。</li>
+    </ul>
+
+    <h2 id="free">無料で開ける本</h2>
+    <p>10冊まで無料です。1ページめくったときに1冊と数えます。</p>
+    <table class="plain">
+      <tr><th>数えない</th><td>作ったノート、サンプル、一度数えた本</td></tr>
+      <tr><th>同じ本とみなす</th><td>書き込んだ本、Shakitto で直した本、本棚の中で名前を変えた本</td></tr>
+      <tr><th>別の本とみなす</th><td>別の端末に、違う名前で入れた本</td></tr>
+    </table>
+    <p class="note">本を消しても、アプリを入れ直しても、数は戻りません。</p>
+
+    <h2 id="purchase">購入</h2>
+    <p>すべて買い切りです。同じ Apple アカウントの iPhone、iPad、Mac で使えます。</p>
+    <table class="plain">
+      <tr><th>本棚を広げる</th><td>何冊でも開ける</td></tr>
+      <tr><th>ノートと書き込み</th><td>書き込み、ページの編集、ノート作り。パラパラ漫画の書き出しに透かしが入らない</td></tr>
+      <tr><th>ぜんぶセット</th><td>両方</td></tr>
+    </table>
+    <p class="note">返金は Apple の<a href="https://reportaproblem.apple.com/">問題を報告する</a>から申し込めます。</p>
+
+    <h2 id="trouble">困ったとき</h2>
+    <details>
+      <summary>本に「?」が付いて開けない</summary>
+      <p>ファイルが見つからない本です。開いて、ファイルを選び直してください。</p>
+    </details>
+    <details>
+      <summary>ほかの端末に本棚が出てこない</summary>
+      <p>同じ Apple アカウントで、iCloud Drive の同じフォルダを選んでいるか確かめてください。反映に時間がかかることもあります。</p>
+    </details>
+    <details>
+      <summary>購入したのに使えない</summary>
+      <p>設定の「購入を復元」を押してください。</p>
+    </details>
+    <details>
+      <summary>ZIP などの本が開くまでに時間がかかる</summary>
+      <p>時間がかかるのは最初の1回だけです。</p>
+    </details>
+    <details>
+      <summary>不具合を見つけた</summary>
+      <p>設定の「不具合を報告」からお送りください。送る内容は、先に確かめられます。</p>
+    </details>
+    <p>ほかのご質問は、<a href="https://docs.google.com/forms/d/e/1FAIpQLSdFnJ3fIsRBav_5NzZ7BUNOT_yaGsmcBp012OD9WelbTRFwyA/viewform">お問い合わせフォーム</a>からどうぞ。</p>
+  </main>
+  <footer>
+    <a href="/hiratto/">Hiratto</a><a href="/privacy/">プライバシーポリシー</a><a href="/">waiwai</a>
+    <span>© 2026 waiwai</span>
+  </footer>
+</body>
+</html>

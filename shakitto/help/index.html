@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shakitto ヘルプ</title>
+  <meta name="description" content="Shakitto の使い方、仕上げの設定、保存、画質についての説明です。">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="icon" href="/assets/shakitto.png">
+</head>
+<body>
+  <header class="site"><a href="/shakitto/">Shakitto</a></header>
+  <main>
+    <h1>Shakitto ヘルプ</h1>
+    <p class="lead">使い方と、よくいただく疑問をまとめました。</p>
+
+    <nav class="toc">
+      <ol>
+        <li><a href="#start">使い方</a></li>
+        <li><a href="#review">要確認のページ</a></li>
+        <li><a href="#hand">手で直す</a></li>
+        <li><a href="#finish">仕上げ</a></li>
+        <li><a href="#save">保存</a></li>
+        <li><a href="#quality">画質と処理</a></li>
+        <li><a href="#trouble">困ったとき</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="start">使い方</h2>
+    <ol>
+      <li>本をウィンドウにドロップします。何冊かまとめて入れると、保存のたびに次の本が開きます。</li>
+      <li>「解析」を押すと、全ページの傾きと向きをまとめて判定します。</li>
+      <li>要確認のページがあれば、「確認をはじめる」で1枚ずつ見ます。</li>
+      <li>「上書き保存」か「別名で保存」で保存します。</li>
+    </ol>
+    <p>開ける形式は、PDF、ZIP、CBZ、RAR、CBR、7z と、画像の入ったフォルダです。</p>
+    <p>紙を撮った写真をドロップすると、紙の形に切り抜き、影と縦の筋を消して、1つの PDF にまとめます。</p>
+
+    <h2 id="review">要確認のページ</h2>
+    <p>判定に自信のないページは「要確認」として残します。確認の画面では、補正の前と後を見比べて、そのままでよければ <kbd>⏎</kbd> で次へ進みます。</p>
+    <p>要確認にするページの多さは、設定で「多め」「標準」「少なめ」から選べます。</p>
+
+    <h2 id="hand">手で直す</h2>
+    <table class="plain">
+      <tr><th><kbd>[</kbd> <kbd>]</kbd></th><td>0.1° ずつ傾ける</td></tr>
+      <tr><th><kbd>⇧</kbd> <kbd>[</kbd> <kbd>]</kbd></th><td>0.5° ずつ傾ける</td></tr>
+      <tr><th><kbd>R</kbd></th><td>上下を反転</td></tr>
+      <tr><th><kbd>0</kbd></th><td>傾きを補正しない</td></tr>
+      <tr><th><kbd>B</kbd></th><td>補正前のままにする</td></tr>
+      <tr><th><kbd>G</kbd></th><td>方眼を重ねて、行がまっすぐか確かめる</td></tr>
+      <tr><th><kbd>←</kbd> <kbd>→</kbd></th><td>前のページ、次のページ</td></tr>
+    </table>
+    <p>ページをドラッグしても回せます。<kbd>⌥</kbd> を押しながらドラッグすると、細かく調整できます。</p>
+
+    <h2 id="finish">仕上げ</h2>
+    <p>ツールバーの「仕上げ」で、保存するときの見た目を整えます。</p>
+    <dl>
+      <dt>傾けたときの余白</dt>
+      <dd>ページを傾けると、角にすき間ができます。紙の色で埋める、周りの色で埋める、少し拡大して隠す、埋めない、から選べます。</dd>
+      <dt>縦の筋と影</dt>
+      <dd>設定で「スキャンの縦の筋と影を消す」をオンにすると、保存するときに消します。消したページの画像だけを作り直します。</dd>
+      <dt>明るさを揃える</dt>
+      <dd>スキャンの具合でページごとに違う、紙の白さと文字の黒さを揃えます。もともと揃っているページには手を加えません。</dd>
+      <dt>サイズを揃える</dt>
+      <dd>見開きで左右のページの大きさが合うように、ページの大きさを揃えます。表紙や折り込みなど、大きさが大きく違うページはそのままにします。</dd>
+    </dl>
+
+    <h2 id="save">保存</h2>
+    <ul>
+      <li>「上書き保存」では、元のファイルをゴミ箱に移してから、直した本を同じ名前で置きます。</li>
+      <li>ZIP などの書庫や画像のフォルダは、同じフォルダに PDF として保存します。元のファイルはそのまま残ります。</li>
+      <li>「本の情報」で、タイトル、著者、出版社、発行年を PDF に書き込めます。Finder やほかのアプリで表示されます。</li>
+      <li>保存したあと、「Hiratto で読む」から、すぐに本棚アプリ Hiratto で開けます。</li>
+    </ul>
+
+    <h2 id="quality">画質と処理</h2>
+    <p>傾きと向きは、ページの表示の指定で直します。画像を圧縮し直さないので、画質は落ちません。縦の筋と影を消したページと、撮った写真は、画像を作り直します。</p>
+    <p>解析はすべて、この Mac の中で行います。本のファイルや画像を外に送ることはありません。</p>
+
+    <h2 id="trouble">困ったとき</h2>
+    <dl>
+      <dt>保存するときに、フォルダへのアクセスを求められる</dt>
+      <dd>書庫や画像のフォルダから PDF を作るときは、保存先のフォルダを一度だけ許可してください。</dd>
+      <dt>表紙やイラストのページまで回ってしまう</dt>
+      <dd>そのページを開いて「補正前のままにする」を押してください。</dd>
+      <dt>二度目に開くと速い</dt>
+      <dd>開いた本のページの画像を、キャッシュとして残しています。設定から削除できます。</dd>
+      <dt>不具合を見つけた</dt>
+      <dd>設定の「不具合を報告」からお送りください。送る前に、送る内容をすべて確かめられます。本の名前や中身は含みません。</dd>
+    </dl>
+    <p>ほかのご質問は、<a href="https://docs.google.com/forms/d/e/1FAIpQLSdFnJ3fIsRBav_5NzZ7BUNOT_yaGsmcBp012OD9WelbTRFwyA/viewform">お問い合わせフォーム</a>からどうぞ。</p>
+  </main>
+  <footer>
+    <a href="/shakitto/">Shakitto</a><a href="/privacy/">プライバシーポリシー</a><a href="/">waiwai</a>
+    <span>© 2026 waiwai</span>
+  </footer>
+</body>
+</html>
